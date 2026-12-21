@@ -1,5 +1,9 @@
 # Toyota Aygo II Phase 2 (`AB40` · 2018 · 89 CV · 5-Door · `x-shift`) Custom `x-touch` OS
 
+> **Live Interactive Demo:** **[https://aygo-xtouch-os.vercel.app](https://aygo-xtouch-os.vercel.app)** — test-drive inside the simulated 7" Pioneer `x-touch` bezel (`W`/`S` pedals, `A`/`D` paddles, `R/N/E/M` gears, or click **IN-CAR FULLSCREEN MODE**).
+
+![Toyota Aygo x-touch Custom OS Cockpit](screenshots/cockpit-preview.png)
+
 A custom 7-inch (800×480 / responsive fullscreen) infotainment, DAB+ Web Radio, Night Radar GPS, and live OBD2 telemetry **Progressive Web App (PWA)** built specifically for the **2018 Toyota Aygo II Phase 2 (89 CV, 5-door, `x-shift` automated manual)** — designed to work **in-car for €0 to €30 total**.
 
 ---
