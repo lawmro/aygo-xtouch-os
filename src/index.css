@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@layer base {
+  :root,
+  [data-theme="x-red"] {
+    --accent: #eb0a1e;
+    --accent-bright: #ff2a3c;
+    --accent-soft: rgba(235, 10, 30, 0.16);
+    --accent-glow: rgba(235, 10, 30, 0.48);
+    --secondary: #f59e0b;
+    --panel-bg: rgba(16, 18, 25, 0.88);
+    --panel-border: rgba(255, 255, 255, 0.09);
+    --screen-bg: #080a0f;
+  }
+
+  [data-theme="x-cyan"] {
+    --accent: #00d4ff;
+    --accent-bright: #5ce4ff;
+    --accent-soft: rgba(0, 212, 255, 0.15);
+    --accent-glow: rgba(0, 212, 255, 0.45);
+    --secondary: #a855f7;
+    --panel-bg: rgba(11, 18, 28, 0.9);
+    --panel-border: rgba(0, 212, 255, 0.16);
+    --screen-bg: #060b12;
+  }
+
+  [data-theme="retro-86"] {
+    --accent: #22f39a;
+    --accent-bright: #6effbe;
+    --accent-soft: rgba(34, 243, 154, 0.15);
+    --accent-glow: rgba(34, 243, 154, 0.45);
+    --secondary: #ffb020;
+    --panel-bg: rgba(8, 20, 16, 0.92);
+    --panel-border: rgba(34, 243, 154, 0.22);
+    --screen-bg: #040d0a;
+  }
+
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #050608;
+    color: #f8fafc;
+    touch-action: manipulation;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+}
+
+.font-display {
+  font-family: 'Chakra Petch', sans-serif;
+}
+
+.font-mono-num {
+  font-family: 'JetBrains Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle automotive carbon weave background */
+.carbon-bg {
+  background-color: #0b0d12;
+  background-image:
+    radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 0),
+    radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 0);
+  background-size: 12px 12px;
+  background-position: 0 0, 6px 6px;
+}
+
+/* Dark-mode filter for OpenStreetMap iframe so it looks like a native OEM night radar */
+.automotive-map-filter {
+  filter: invert(92%) hue-rotate(185deg) saturate(85%) brightness(92%) contrast(108%);
+}
+
+@keyframes shiftFlash {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.25; }
+}
+
+.animate-shift-flash {
+  animation: shiftFlash 0.16s infinite;
+}
+
+/* Hide scrollbars inside 7-inch viewport panels while keeping scrollability */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

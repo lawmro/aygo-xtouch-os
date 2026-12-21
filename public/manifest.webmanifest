@@ -1,0 +1,18 @@
+{
+  "name": "Toyota Aygo x-touch OS (AB40 Phase 2)",
+  "short_name": "Aygo OS",
+  "description": "Custom 7-inch Infotainment, Web Radio & OBD2/GPS Telemetry for 2018 Toyota Aygo II Phase 2 (89 CV, 5-Door, x-shift)",
+  "start_url": "/?kiosk=1",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#06070a",
+  "theme_color": "#EB0A1E",
+  "icons": [
+    {
+      "src": "/aygo-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
